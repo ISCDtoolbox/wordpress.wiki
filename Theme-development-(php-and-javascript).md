@@ -1,0 +1,1 @@
+This page is intended to keep a trace of the theme structure, organization, and allow further developments or modifications on the website behavior and appearance. 
