@@ -30,8 +30,9 @@ The behaviour should be back to normal
 
 #### 3 - Content (pages and news) restoration
 
-The file "backup.xml" contains a backup of the website pages. It can be re-imported if the wordpress installation has been corrupted on a new wordpress installation, by navigating to _Tools -> Import_ and choosing the wordpress importer.
+The file "iscd.backup.xml" contains a backup of the website pages. It can be re-imported if the wordpress installation has been corrupted on a new wordpress installation, by navigating to _Tools -> Import_ and choosing the wordpress importer.
 
 #### 4 - Media restoration
 
-To do...
+A backup of the media present on the website exist in the ISCD synology file station (Projets -> Wordpress).
+To restore this data to the wordpress installation, simply copy (scp) the full folder to /var/www/html/wp-content/ and rename the transfered folder as **uploads**.
